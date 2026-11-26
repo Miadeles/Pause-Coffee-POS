@@ -1,0 +1,30 @@
+# Environment variables and local credentials
+.env
+.env.*
+!.env.example
+
+# Local configuration
+config/database.local.php
+
+# Log files
+*.log
+logs/
+
+# Temporary files and database backups
+*.tmp
+*.bak
+*.backup
+*.sql.gz
+
+# Dependencies
+node_modules/
+vendor/
+
+# Editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
